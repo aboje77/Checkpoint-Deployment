@@ -1,0 +1,13 @@
+{
+  "name": "todolist-mern",
+  "private": true,
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server/dist/index.js",
+    "build": "npm install --prefix client && npm install --prefix server && npm run build --prefix client && npm run build --prefix server",
+    "postinstall": "npm run build"
+  }
+}
